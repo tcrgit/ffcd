@@ -21,6 +21,6 @@
 
 ## Limitations
 
-Throws an error when one directory contains a filename that this is the same as a directory in the other directory.
+Throws a type error when one directory contains a filename that is the same as a directory in the other directory.
 
-Use `filecmp/dircmp` instead when a comparison by more than the existince of the same filenames is necessary
+Use `filecmp/dircmp` instead when a comparison by more than the existence of the same filenames is necessary
